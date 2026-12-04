@@ -2,5 +2,3 @@ This is my first line of text.
 I am writing text into a file with python!
 I am continuing to learn how to write into a txt file!
 This line was appended to the file.
-testing this out 
-esit!
