@@ -1,1 +1,4 @@
-
+This is my first line of text.
+I am writting text into a file with python!
+I am continueing to learn how to write into a file into a txt file!
+This line was appended to the file.
